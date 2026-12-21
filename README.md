@@ -1,0 +1,1 @@
+alt-tls-check probes cidr blocks with a short timeout and prints plain output.
