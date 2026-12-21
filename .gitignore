@@ -1,0 +1,7 @@
+# chloe-leclercq/alt-tls-check
+bin/
+*.test
+.env.local
+*.log
+dist/
+*.swp
